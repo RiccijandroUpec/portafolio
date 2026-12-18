@@ -60,7 +60,6 @@
       } catch (_) {}
     </script>
     <script defer src="script.js"></script>
-    <script defer src="descargas/descarga-pin.js"></script>
 
     <script type="application/ld+json">
       {
@@ -371,8 +370,7 @@
                 <li>Flutter</li><li>Dart</li><li>SQLite</li><li>PDF</li><li>Excel</li>
               </ul>
               <div class="project-links">
-                <button class="btn btn-sm btn-primary" type="button" id="barApkBtn">Descargar APK 🔒</button>
-                <span class="project-private">Descarga con PIN · Android 7 o superior</span>
+                <span class="project-private">Android 7 o superior · demo bajo solicitud</span>
               </div>
             </div>
             <div class="project-visual project-shots">
@@ -380,19 +378,6 @@
               <img class="shot-phone" src="img/bar-escolar-reportes.webp" alt="Reportes de Bar Escolar en el celular: ventas del día, dinero que entró, consumo a cuenta y ticket promedio" width="540" height="1200" loading="lazy" />
             </div>
           </article>
-
-          <dialog class="pin-dialog" id="barApkDialog" aria-labelledby="barApkTitulo">
-              <form method="dialog" id="barApkForm">
-                <h3 id="barApkTitulo">Descargar Bar Escolar</h3>
-                <p>Escribe el PIN de descarga.</p>
-                <input id="barApkPin" type="password" inputmode="numeric" autocomplete="off" maxlength="12" placeholder="PIN" required />
-                <p class="pin-estado" id="barApkEstado" role="status"></p>
-                <div class="pin-acciones">
-                  <button class="btn btn-sm btn-outline" type="button" value="cancel" id="barApkCancelar">Cancelar</button>
-                  <button class="btn btn-sm btn-primary" type="submit" id="barApkOk">Descargar</button>
-                </div>
-              </form>
-            </dialog>
 
           <div class="project-grid">
             <article class="project reveal">
