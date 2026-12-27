@@ -66,6 +66,12 @@
   .compact .item { margin-bottom: 2.6mm; }
   .compact .item p { font-size: 8.6pt; color: #3c4450; }
 
+  /* Página 2: más contenido, menos aire */
+  .p2 main { padding: 11mm 12mm 8mm 10mm; line-height: 1.38; }
+  .p2 main h2 { margin: 4mm 0 2.4mm; }
+  .p2 .item { margin-bottom: 2.6mm; }
+  .p2 .compact .item { margin-bottom: 1.8mm; }
+
   /* Barra para la versión web */
   .toolbar { position: sticky; top: 0; z-index: 5; display: flex; justify-content: center; gap: 3mm; padding: 3mm; background: rgba(233,231,225,.92); backdrop-filter: blur(6px); }
   .toolbar a { font: 600 10pt "Inter", sans-serif; border-radius: 99px; padding: 2.2mm 5mm; border: 1px solid #c9c4b8; background: #fff; color: var(--ink); }
@@ -188,11 +194,12 @@
 </div>
 
 <!-- PÁGINA 2 -->
-<div class="page">
+<div class="page p2">
   <aside>
     <h2>Formación</h2>
     <ul>
       <li><b>Ingeniero en Ciencias de la Computación</b><br />Universidad Politécnica Estatal del Carchi (UPEC)<br /><span class="muted">Título registrado en la SENESCYT · 2 dic. 2025</span></li>
+      <li><b>Maestría en Educación con mención en Matemáticas</b><br />Universidad Bolivariana del Ecuador (UBE)<br /><span class="muted">En curso</span></li>
     </ul>
 
     <h2>Cursos</h2>
@@ -235,9 +242,17 @@
     </div>
 
     <div class="item">
+      <div class="item-head"><h3>Docente de Computación y Matemáticas</h3><span class="date">ACTUALIDAD</span></div>
+      <p class="where">Unidad Educativa Particular Eduard Spranger · Ibarra</p>
+      <ul>
+        <li>Creé Spranger Lab, plataforma de lecciones y minijuegos de Computación (Inicial a 7.º EGB), y el generador de los libros y guías de la materia.</li>
+      </ul>
+    </div>
+
+    <div class="item">
       <div class="item-head"><h3>Asesor comercial</h3><span class="date">ACTUALIDAD</span></div>
       <p class="where">Moda RM</p>
-      <ul><li>Asesoría en tecnología y electrodomésticos y planes de pago con Crédito Directo RM.</li></ul>
+      <ul><li>Tecnología, electrodomésticos y planes de pago con Crédito Directo RM.</li></ul>
     </div>
 
     <div class="item">
@@ -247,8 +262,8 @@
     </div>
 
     <div class="item">
-      <div class="item-head"><h3>Docente de Computación y Emprendimiento</h3><span class="date">DOCENCIA</span></div>
-      <p class="where">UE San Pedro Pascual · también docente de reemplazo de Matemática en UE Pablo Muñoz Vega</p>
+      <div class="item-head"><h3>Docente de Computación y Emprendimiento</h3><span class="date">ANTERIOR</span></div>
+      <p class="where">UE San Pedro Pascual · reemplazo de Matemática en UE Pablo Muñoz Vega</p>
       <ul><li>Lógica de programación con Scratch, Python y GitHub; ofimática, seguridad digital y emprendimiento tecnológico.</li></ul>
     </div>
 
@@ -266,6 +281,8 @@
 
     <h2>Otros proyectos</h2>
     <div class="grid2 compact">
+      <div class="item"><h3>Kiosko de Impresiones</h3><p>El cliente sube su archivo desde el celular y se imprime en el local. Laravel, Node.js, app Flutter con avisos push; 121 pruebas.</p></div>
+      <div class="item"><h3>Spranger Lab</h3><p>Lecciones y minijuegos para el laboratorio, dirigidos por el profesor en red local. Node.js y WebSocket.</p></div>
       <div class="item"><h3>POS y facturación multi-tenant</h3><p>SaaS para varios comercios con comprobantes del SRI y datos aislados por comercio. Laravel, React, Docker.</p></div>
       <div class="item"><h3>Bot de WhatsApp con IA</h3><p>Recargas y pagos: la IA clasifica la intención y Playwright ejecuta el flujo, con código de un solo uso.</p></div>
       <div class="item"><h3>RickTech · catering con IA</h3><p>Menús con drag &amp; drop, costeo por receta y menús semanales generados con Gemini.</p></div>

@@ -33,6 +33,8 @@ Marca personal de Richard Stalyn Rodriguez Villarreal, Ingeniero en Computación
 | Dietas hospitalarias | Seguimiento de dietas de pacientes | [GitHub](https://github.com/RiccijandroUpec/dietas-hospital) |
 | CyR Shop | Tienda en línea con pedido por WhatsApp | [cyrshop.app](https://cyrshop.app/) |
 | Agenda de Crédito | App Android de uso interno (Flutter + Kotlin, SQLCipher) | privado |
+| Kiosko de Impresiones | El cliente sube su archivo desde el celular, el local confirma el pago con PIN y se imprime (Laravel, Node.js, Flutter). Bot de WhatsApp en piloto | [kiosko.cyrshop.app](https://kiosko.cyrshop.app/) |
+| Spranger Lab | Plataforma y generador de libros de Computación, Inicial a 7.º EGB (Node.js, WebSocket) | uso en el laboratorio de la U.E. Eduard Spranger |
 | Cambio | Calculadora de vuelto con modo práctica, sin internet ni permisos (Android, 13 KB), como destacado con capturas | prueba cerrada en Google Play |
 
 ## 🧭 Secciones
