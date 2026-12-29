@@ -24,7 +24,7 @@ Marca personal de Richard Stalyn Rodriguez Villarreal, Ingeniero en Computación
 | Proyecto | Qué es | Enlace |
 |---|---|---|
 | Valkyria | Web, panel y app Flutter para un box de CrossFit (cliente real) | [valkyria.cyrshop.app](https://valkyria.cyrshop.app/) |
-| Daness | Agenda, fichas clínicas, seguimiento de medidas, vista TV y página pública del spa (cliente real) | [daness.cyrshop.app](https://daness.cyrshop.app/) (panel privado) |
+| Daness | Agenda, fichas clínicas, seguimiento de medidas, vista TV y página pública del spa (a medida) | fuera de línea desde el 26-12-2026, demo bajo solicitud |
 | Quindello | Walkie talkie sin internet en Kotlin: red mesh por Bluetooth, voz Opus, SOS, cifrado y firmas | [quindello.cyrshop.app](https://quindello.cyrshop.app/) |
 | Quinde POS | Punto de venta con facturación SRI: escritorio (Java, GPL) y Android (Flutter) | [quindepos.cyrshop.app](https://quindepos.cyrshop.app/) |
 | POS multi-tenant | SaaS de punto de venta y facturación para varios comercios | privado |
